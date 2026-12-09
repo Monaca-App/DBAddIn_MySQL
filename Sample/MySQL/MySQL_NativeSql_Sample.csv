@@ -1,10 +1,9 @@
 TITLE, "MySQL / MariaDB 拡張特化 ネイティブ SQL サンプル (SHOW / EXPLAIN)"
 ; MySQL 固有の SHOW TABLE STATUS および EXPLAIN を直接送信
 COMMAND, "MYSQL_NATIVE_DIAG"
-,PARAM, "PROFILE_NAME"
-,SEQUENCE, 010, Param_Set, "PROFILE_NAME", "MES_MySQL"
-,SEQUENCE, 020, Db_Open, "$PROFILE_NAME$"
-,SEQUENCE, 030, Db_NativeSql, "mysql", "SHOW TABLE STATUS;", "Query"
-,SEQUENCE, 040, Db_NativeSql, "mysql", "EXPLAIN SELECT * FROM qc_inspections LIMIT 50;", "Query"
-,SEQUENCE, 050, Db_Close
-,SEQUENCE, 060, Exit
+,PARAM, PROFILE_NAME, Text, "接続プロファイル名", "QC_MySQL_Prod"
+,SEQUENCE, 010, Db_Open, "$PROFILE_NAME$"
+,SEQUENCE, 020, Db_NativeSql, "mysql", "SHOW TABLE STATUS;", "Query"
+,SEQUENCE, 030, Db_NativeSql, "mysql", "EXPLAIN SELECT * FROM qc_inspections LIMIT 50;", "Query"
+,SEQUENCE, 040, Db_Close
+,SEQUENCE, 050, Exit

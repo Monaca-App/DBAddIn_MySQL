@@ -1,4 +1,4 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <DbEmulatorConfig>
-  <Channel Name="DB_MySQL_Channel" Mode="DialectTranslateBridge" BindAddress="127.0.0.1" Port="13306" SourceDialect="MySql" TargetDialect="Sqlite" BackendProfileName="Profile_MySQL" PresetName="General_Orders" AccessArch="Auto" />
+  <Channel Name="DB_MySQL_Channel" Mode="DialectTranslateBridge" BindAddress="127.0.0.1" Port="13306" SourceDialect="MySql" TargetDialect="Sqlite" BackendProfileName="Profile_MySQL" PresetName="Factory_QC" AccessArch="Auto" />
 </DbEmulatorConfig>
